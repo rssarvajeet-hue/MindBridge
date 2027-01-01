@@ -39,7 +39,7 @@ async function importVaultKey(hexKey: string): Promise<CryptoKey> {
 }
 
 export async function encryptVaultPayload(
-  payload: Record<string, unknown>,
+  payload: unknown,
   hexKey: string = DEMO_KEY_HEX
 ): Promise<{ ciphertext: string; iv: string }> {
   const key = await importVaultKey(hexKey);
